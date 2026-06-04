@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btnLoadBanner"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Load Banner" />
+
+        <Button
+            android:id="@+id/btnLoadInterstitial"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Load Interstitial" />
+
+        <Button
+            android:id="@+id/btnLoadRewarded"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Load Rewarded" />
+
+        <Button
+            android:id="@+id/btnLoadRewardedInterstitial"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Load Rewarded Interstitial" />
+
+        <Button
+            android:id="@+id/btnLoadNative"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Load Native" />
+
+        <Button
+            android:id="@+id/btnLoadAppOpen"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Load App Open" />
+
+        <FrameLayout
+            android:id="@+id/bannerContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <FrameLayout
+            android:id="@+id/nativeAdContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:text="Logs..." />
+    </LinearLayout>
+</ScrollView>
